@@ -1,0 +1,3 @@
+Welcome to the apache2-guide wiki!
+The Apache web server is an open-source HTTP server for modern operating systems including Linux and Windows. It is the most popular web server on the Internet. The configuration file of Apache and the installation method varies according to different distributions of Linux. But the default document root is /var/www/html in all distributions.![web-server](https://www.layerstack.com/img/docs/resources/Apachediagram1.jpg)
+This document is a guide for anyone who wants to learn basic of apache web server and its configuration process.
